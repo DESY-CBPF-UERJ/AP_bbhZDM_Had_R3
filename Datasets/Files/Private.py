@@ -24,12 +24,14 @@ datasets["0_24"] = [
 ["Signal_H600_a200_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H600_a200_chi100"],
 ["Signal_H600_a400_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H600_a400_chi100"],
 ["Signal_H800_a200_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H800_a200_chi100"],
+#["Signal_H800_a400_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H800_a400_chi100"],  # Legacy production
 ["Signal_H800_a400_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H800_a400_chi100"],
 ["Signal_H1100_a200_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H1100_a200_chi100"],
 ["Signal_H1100_a400_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H1100_a400_chi100"],
 ["Signal_H1100_a600_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H1100_a600_chi100"],
 ["Signal_H1100_a900_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H1100_a900_chi100"],
 ["Signal_H1400_a200_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H1400_a200_chi100"],
+#["Signal_H1400_a400_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H1400_a400_chi100"],  # Legacy production
 ["Signal_H1400_a400_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H1400_a400_chi100"],
 ["Signal_H1400_a600_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H1400_a600_chi100"],
 ["Signal_H1400_a900_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H1400_a900_chi100"],
@@ -46,5 +48,8 @@ datasets["0_24"] = [
 ["Signal_H2000_a900_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H2000_a900_chi100"],
 ["Signal_H2000_a1200_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H2000_a1200_chi100"],
 ["Signal_H2000_a1500_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H2000_a1500_chi100"],
+#["Signal_H2000_a1800_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H2000_a1800_chi100"],  # Legacy production
 ["Signal_H2000_a1800_chi100", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H2000_a1800_chi100"],
+["Signal_H1400_a400_chi45", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H1400_a400_chi45_new"],
+["Signal_H800_a400_chi45", "/eos/user/m/mlopescr/Miguel_Project_2HDM/EXO-RunIII2024Summer/generation/H800_a400_chi45_new"],
 ]

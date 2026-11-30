@@ -54,27 +54,27 @@ s_ds_info = { # [DatasetName, Production ID, PROC_XSEC[pb], XSEC_UNC[pb], XSEC_A
     #["Signal_A400_a100",                '99',       0.1674263,           0.,                'unknown'],
     #["Signal_A1000_a100",               '99',       0.0101514,           0.,                'unknown'],
 
-    # chi100 samples: temporary unit cross section for normalized shape comparisons
-    ["Signal_A800_a400_chi100",          '99',       1.0,                 0.,                'unknown'],
-    ["Signal_A1400_a400_chi100",         '99',       1.0,                 0.,                'unknown'],
-    ["Signal_A2000_a1800_chi100",        '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H800_a400_chi100",          '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H1400_a400_chi100",         '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H2000_a1800_chi100",        '99',       1.0,                 0.,                'unknown'],
+    # Legacy chi100 production (disabled); H manifests archived as *_legacy.txt.
+    #["Signal_A800_a400_chi100",          '99',       1.0,                 0.,                'unknown'],
+    #["Signal_A1400_a400_chi100",         '99',       1.0,                 0.,                'unknown'],
+    #["Signal_A2000_a1800_chi100",        '99',       1.0,                 0.,                'unknown'],
+    #["Signal_H800_a400_chi100",          '99',       1.0,                 0.,                'unknown'],
+    #["Signal_H1400_a400_chi100",         '99',       1.0,                 0.,                'unknown'],
+    #["Signal_H2000_a1800_chi100",        '99',       1.0,                 0.,                'unknown'],
 
-    # fixed samples: temporary unit cross section for normalized shape comparisons
-    ["Signal_H800_a400_chi100_fixed",    '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H1400_a400_chi100_fixed",   '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H2000_a1800_chi100_fixed",  '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H800_a400_chi45_fixed",     '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H1400_a400_chi45_fixed",    '99',       1.0,                 0.,                'unknown'],
+    # Corrected production (formerly fixed; chi100 EOS paths updated): temporary unit cross section for normalized shape comparisons
+    ["Signal_H800_a400_chi100",    '99',       1.0,                 0.,                'unknown'],
+    ["Signal_H1400_a400_chi100",   '99',       1.0,                 0.,                'unknown'],
+    ["Signal_H2000_a1800_chi100",  '99',       1.0,                 0.,                'unknown'],
+    ["Signal_H800_a400_chi45",     '99',       1.0,                 0.,                'unknown'],
+    ["Signal_H1400_a400_chi45",    '99',       1.0,                 0.,                'unknown'],
 ],
 }
 
 
 
 # Additional 2024 chi100 points; 1 pb is a placeholder for shape comparisons only.
-# The three previously registered H chi100 benchmarks remain in s_ds_info above.
+# The three corrected H chi100 benchmarks are registered in s_ds_info above.
 s_ds_info_2024 = {
     "Signal": [
         ["Signal_H600_a200_chi100", "99", 1.0, 0., "unknown"],
