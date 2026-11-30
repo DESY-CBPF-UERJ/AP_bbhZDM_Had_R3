@@ -72,6 +72,37 @@ s_ds_info = { # [DatasetName, Production ID, PROC_XSEC[pb], XSEC_UNC[pb], XSEC_A
 }
 
 
+
+# Additional 2024 chi100 points; 1 pb is a placeholder for shape comparisons only.
+# The three previously registered H chi100 benchmarks remain in s_ds_info above.
+s_ds_info_2024 = {
+    "Signal": [
+        ["Signal_H600_a200_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H600_a400_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H800_a200_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1100_a200_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1100_a400_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1100_a600_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1100_a900_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1400_a200_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1400_a600_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1400_a900_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1400_a1200_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1700_a200_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1700_a400_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1700_a600_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1700_a900_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1700_a1200_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H1700_a1500_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H2000_a200_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H2000_a400_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H2000_a600_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H2000_a900_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H2000_a1200_chi100", "99", 1.0, 0., "unknown"],
+        ["Signal_H2000_a1500_chi100", "99", 1.0, 0., "unknown"],
+    ],
+}
+
 #----------------------------------------------------------------------------------------
 # [DO NOT TOUCH THIS PART]
 #----------------------------------------------------------------------------------------
@@ -83,7 +114,10 @@ for period in paths.keys():
 
     for key in s_ds_info.keys():
         s_ds[key+"_"+period] = []
-        for ds in s_ds_info[key]:
+        period_samples = s_ds_info[key]
+        if period == "0_24":
+            period_samples = period_samples + s_ds_info_2024.get(key, [])
+        for ds in period_samples:
             list_temp = []
             list_temp.append(ds[0]+"_"+period)
             list_temp.append(ds[1]+year+dti)
