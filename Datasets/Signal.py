@@ -25,7 +25,7 @@ s_ds_info = { # [DatasetName, Production ID, PROC_XSEC[pb], XSEC_UNC[pb], XSEC_A
     #["Signal_H800_a100",                '99',       0.001077540,         0.,                'unknown'],
     #["Signal_H800_a200",                '99',       0.001106750,         0.,                'unknown'],
     #["Signal_H800_a300",                '99',       0.001073550,         0.,                'unknown'],
-    ["Signal_H800_a400",                '99',       0.000997824,         0.,                'unknown'],
+   # ["Signal_H800_a400",                '99',       0.000997824,         0.,                'unknown'],
     #["Signal_H800_a600",                '99',       0.000491448,         0.,                'unknown'],
 
     #["Signal_H1000_a100",               '99',       0.000339449,         0.,                'unknown'],
@@ -44,7 +44,7 @@ s_ds_info = { # [DatasetName, Production ID, PROC_XSEC[pb], XSEC_UNC[pb], XSEC_A
     #["Signal_H1400_a100",               '99',       0.0000231458,        0.,                'unknown'],
     #["Signal_H1400_a200",               '99',       0.0000465128,        0.,                'unknown'],
     #["Signal_H1400_a300",               '99',       0.0000483574,        0.,                'unknown'],
-    ["Signal_H1400_a400",               '99',       0.0000479414,        0.,                'unknown'],
+   # ["Signal_H1400_a400",               '99',       0.0000479414,        0.,                'unknown'],
     #["Signal_H1400_a500",               '99',       0.0000478078,        0.,                'unknown'],
     #["Signal_H1400_a1000",              '99',       0.0000417914,        0.,                'unknown'],
 
@@ -55,19 +55,38 @@ s_ds_info = { # [DatasetName, Production ID, PROC_XSEC[pb], XSEC_UNC[pb], XSEC_A
     #["Signal_A1000_a100",               '99',       0.0101514,           0.,                'unknown'],
 
     # chi100 samples: temporary unit cross section for normalized shape comparisons
-    ["Signal_A800_a400_chi100",          '99',       1.0,                 0.,                'unknown'],
-    ["Signal_A1400_a400_chi100",         '99',       1.0,                 0.,                'unknown'],
-    ["Signal_A2000_a1800_chi100",        '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H800_a400_chi100",          '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H1400_a400_chi100",         '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H2000_a1800_chi100",        '99',       1.0,                 0.,                'unknown'],
+    ["Signal_H600_a200_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H600_a400_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H800_a200_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H800_a400_chi100", '99', 1.0, 0., 'unknown'],
+    ["Signal_H1100_a200_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H1100_a400_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H1100_a600_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H1100_a900_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H1400_a200_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H1400_a400_chi100", '99', 1.0, 0., 'unknown'],
+    ["Signal_H1400_a600_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H1400_a900_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H1400_a1200_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H1700_a200_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H1700_a400_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H1700_a600_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H1700_a900_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H1700_a1200_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H1700_a1500_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H2000_a200_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H2000_a400_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H2000_a600_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H2000_a900_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H2000_a1200_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H2000_a1500_chi100", "99", 1.0, 0., "unknown"],
+    ["Signal_H2000_a1800_chi100", '99', 1.0, 0., 'unknown'],
 
-    # fixed samples: temporary unit cross section for normalized shape comparisons
-    ["Signal_H800_a400_chi100_fixed",    '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H1400_a400_chi100_fixed",   '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H2000_a1800_chi100_fixed",  '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H800_a400_chi45_fixed",     '99',       1.0,                 0.,                'unknown'],
-    ["Signal_H1400_a400_chi45_fixed",    '99',       1.0,                 0.,                'unknown'],
+
+
+
+
+    
 ],
 }
 
