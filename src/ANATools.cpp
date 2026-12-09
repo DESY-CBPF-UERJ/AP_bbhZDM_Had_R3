@@ -671,6 +671,20 @@ bool HEPHero::Trigger(){
 //-------------------------------------------------------------------------------------------------
 void HEPHero::Get_Jet_Angular_Variables( int pt_cut ){
 
+    // Same definition as Study_GEN: use all selected b jets, independently of
+    // pt_cut (which only selects the Omega/Chi/FMax variants below).
+    RECO_true_mass_tran_met_close_part_jetB = -1.f;
+    double closestBJetDeltaPhi = 4.; // Larger than the wrapped range [0, pi].
+    for( int iJet : selectedJet ){
+        if( !JetBTAG(iJet, JET_BTAG_WP) ) continue;
+        const double deltaPhi = acos(cos(Jet_phi[iJet] - PFMET_phi));
+        if( deltaPhi < closestBJetDeltaPhi ){
+            closestBJetDeltaPhi = deltaPhi;
+            const double mt2 = 2. * Jet_pt[iJet] * PFMET_pt * (1. - cos(deltaPhi));
+            RECO_true_mass_tran_met_close_part_jetB = sqrt(std::max(0., mt2));
+        }
+    }
+
     if( (pt_cut != 20) && (pt_cut != 30) && (pt_cut != 40) ){
         cout << "Sorry, for angular variables the only cuts acceptable are 20, 30, or 40. Let's consider your cut equal to 20 GeV!" << endl;
         pt_cut = 20;

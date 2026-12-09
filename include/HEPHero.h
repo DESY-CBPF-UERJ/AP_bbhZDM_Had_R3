@@ -114,6 +114,11 @@ class HEPHero : public HEPBase {
         void JECValidationSelection();
         void JECValidationSystematic();
         void FinishJECValidation();
+        void SetupBaseSelection();
+        bool BaseSelectionRegion();
+        void BaseSelectionSelection();
+        void BaseSelectionSystematic();
+        void FinishBaseSelection();
         // INSERT YOUR SELECTION HERE
         
 
@@ -227,6 +232,8 @@ class HEPHero : public HEPBase {
         float MHT40;
         float MHT_trig;
         float MDT;
+        // MET transverse mass with the selected b jet closest in |deltaPhi|; -1 if absent.
+        float RECO_true_mass_tran_met_close_part_jetB;
         float Jet_abseta_max;
         float OmegaMin;
         float ChiMin;
