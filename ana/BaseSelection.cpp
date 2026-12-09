@@ -25,7 +25,6 @@ void HEPHero::SetupBaseSelection() {
     _cutFlow.insert(pair<string, double>("03_MET_MHT_g_200", 0.));
     _cutFlow.insert(pair<string, double>("04_NFatJets_g_0", 0.));
     _cutFlow.insert(pair<string, double>("05_FatJet_Pt_g_200", 0.));
-    _cutFlow.insert(pair<string, double>("06_Omega_g_cut", 0.));
 
     HDF_insert("Nelectrons", &Nelectrons);
     HDF_insert("Nmuons", &Nmuons);
@@ -97,8 +96,6 @@ bool HEPHero::BaseSelectionRegion() {
     _cutFlow.at("05_FatJet_Pt_g_200") += evtWeight;
 
     Get_Jet_Angular_Variables();
-    if (!(OmegaMin > OMEGA_CUT)) return false;
-    _cutFlow.at("06_Omega_g_cut") += evtWeight;
 
     Get_Jet_Shape_Variables();
     // Save both taggers without selecting on either score.
