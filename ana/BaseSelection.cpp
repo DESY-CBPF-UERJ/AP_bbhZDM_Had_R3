@@ -6,6 +6,16 @@ namespace BaseSelection {
     float Jet_phi[4];
     float FatJet_eta;
     float FatJet_phi;
+    // Scalar output buffers for the leading selected AK8 taggers.
+    float FatJet_globalParT3_QCD;
+    float FatJet_globalParT3_TopbWqq;
+    float FatJet_globalParT3_Xbb;
+    float FatJet_globalParT3_Xcc;
+    float FatJet_globalParT3_Xcs;
+    float FatJet_globalParT3_Xqq;
+    float FatJet_globalParT3_withMassTopvsQCD;
+    float FatJet_globalParT3_withMassWvsQCD;
+    float FatJet_globalParT3_withMassZvsQCD;
 }
 
 void HEPHero::SetupBaseSelection() {
@@ -41,6 +51,16 @@ void HEPHero::SetupBaseSelection() {
     HDF_insert("LeadingFatJet_eta", &BaseSelection::FatJet_eta);
     HDF_insert("LeadingFatJet_phi", &BaseSelection::FatJet_phi);
     HDF_insert("LeadingFatJet_msoftdrop", &LeadingFatJet_msoftdrop);
+    HDF_insert("FatJet_msoftdrop", &LeadingFatJet_msoftdrop);
+    HDF_insert("FatJet_globalParT3_QCD", &BaseSelection::FatJet_globalParT3_QCD);
+    HDF_insert("FatJet_globalParT3_TopbWqq", &BaseSelection::FatJet_globalParT3_TopbWqq);
+    HDF_insert("FatJet_globalParT3_Xbb", &BaseSelection::FatJet_globalParT3_Xbb);
+    HDF_insert("FatJet_globalParT3_Xcc", &BaseSelection::FatJet_globalParT3_Xcc);
+    HDF_insert("FatJet_globalParT3_Xcs", &BaseSelection::FatJet_globalParT3_Xcs);
+    HDF_insert("FatJet_globalParT3_Xqq", &BaseSelection::FatJet_globalParT3_Xqq);
+    HDF_insert("FatJet_globalParT3_withMassTopvsQCD", &BaseSelection::FatJet_globalParT3_withMassTopvsQCD);
+    HDF_insert("FatJet_globalParT3_withMassWvsQCD", &BaseSelection::FatJet_globalParT3_withMassWvsQCD);
+    HDF_insert("FatJet_globalParT3_withMassZvsQCD", &BaseSelection::FatJet_globalParT3_withMassZvsQCD);
 
     HDF_insert("MET_pt", &PFMET_pt);
     HDF_insert("MET_phi", &PFMET_phi);
@@ -104,6 +124,15 @@ void HEPHero::BaseSelectionSelection() {
     const int idx = selectedFatJet.at(0);
     BaseSelection::FatJet_eta = FatJet_eta[idx];
     BaseSelection::FatJet_phi = FatJet_phi[idx];
+    BaseSelection::FatJet_globalParT3_QCD = FatJet_globalParT3_QCD[idx];
+    BaseSelection::FatJet_globalParT3_TopbWqq = FatJet_globalParT3_TopbWqq[idx];
+    BaseSelection::FatJet_globalParT3_Xbb = FatJet_globalParT3_Xbb[idx];
+    BaseSelection::FatJet_globalParT3_Xcc = FatJet_globalParT3_Xcc[idx];
+    BaseSelection::FatJet_globalParT3_Xcs = FatJet_globalParT3_Xcs[idx];
+    BaseSelection::FatJet_globalParT3_Xqq = FatJet_globalParT3_Xqq[idx];
+    BaseSelection::FatJet_globalParT3_withMassTopvsQCD = FatJet_globalParT3_withMassTopvsQCD[idx];
+    BaseSelection::FatJet_globalParT3_withMassWvsQCD = FatJet_globalParT3_withMassWvsQCD[idx];
+    BaseSelection::FatJet_globalParT3_withMassZvsQCD = FatJet_globalParT3_withMassZvsQCD[idx];
     HDF_fill();
 }
 
